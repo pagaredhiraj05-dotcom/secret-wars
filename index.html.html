@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Road to Secret Wars — MCU Watch Tracker</title>
+<meta name="claude:search" content="A fan-made watch-order checklist for Avengers: Secret Wars with a countdown, progress and pace stats, filters and stop points. Dark red theme.">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0d0203;--card:#1c0608;--line:#4a1116;--red:#e3121f;--text:#f8eaea;--mut:#b99598;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 50% 0,#5c0710,var(--bg) 520px) var(--bg);color:var(--text);font:15px/1.5 Inter,system-ui,sans-serif}
+main{max-width:680px;margin:auto;padding:24px 16px}h1,h2,.n{font-family:'Bebas Neue',Impact,sans-serif;letter-spacing:.05em;font-weight:400}
+h1{font-size:clamp(3rem,13vw,5.5rem);line-height:.95;margin:8px 0;text-shadow:0 0 30px var(--red)}h2{color:#ff5a63;margin:28px 0 8px;font-size:1.6rem}
+header,.c{text-align:center}.m{color:var(--mut);font-size:13px}
+.g{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:14px 0}.g div{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:8px;text-align:center}.n{font-size:2rem;display:block}
+.bar{height:12px;background:var(--card);border-radius:9px;overflow:hidden}.bar i{display:block;height:100%;background:var(--red);width:0}
+button{font:inherit;color:var(--text);background:var(--card);border:1px solid var(--line);border-radius:20px;padding:7px 13px;cursor:pointer}button[aria-pressed=true],.go{background:var(--red);border-color:var(--red)}
+.f{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:14px 0}
+label{display:flex;gap:12px;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:11px;margin:7px 0;cursor:pointer;scroll-margin:80px}
+label input{accent-color:var(--red);width:20px;height:20px;flex:none}label details{border:0;padding:4px 0 0;font-size:13px}summary{color:#ff5a63;cursor:pointer}label p{margin:4px 0}label.done{opacity:.45}label.done b{text-decoration:line-through}
+.tag{font-size:11px;border:1px solid var(--line);border-radius:9px;padding:0 7px;margin-left:5px;color:var(--mut)}
+.stop{border-left:4px solid var(--red);padding:6px 10px;background:#33080c;font-size:13px}
+details{border-top:1px solid var(--line);padding:10px 0}
+label[hidden]{display:none}.sec{display:block;width:100%;text-align:left;margin:24px 0 8px;padding:12px 16px;border-radius:12px;border:1px solid var(--red);background:linear-gradient(100deg,#8c0b14,var(--card))}.sec .n{font-size:1.7rem}.sec .n:after{content:'▾';float:right}.sec[aria-expanded=false] .n:after{content:'▸'}.sec .bar{height:5px;margin-top:6px}.sec .bar i{background:#fff}
+</style></head><body><main>
+<header><div class="m">Fan-made tracker · The complete MCU watch order</div><h1>ROAD TO<br>SECRET WARS</h1>
+<p>Every movie and show to watch before December 17, 2027, in order, with stop points. Tap anything to check it off. Progress saves on this device.</p></header>
+<div class="g" id="cd"></div><div class="c m">Avengers: Secret Wars premieres <b>Dec 17, 2027</b></div>
+<p class="c"><span class="n" id="pct"></span></p><div class="bar"><i id="fill"></i></div>
+<p class="c"><button class="go" id="next"></button></p><div class="g" id="stats"></div>
+<div class="f" id="f"></div><div class="c m" id="msg" role="status"></div>
+<p class="m">This list uses release order, the order the stories were designed to be watched, with Black Widow moved to just after Civil War. Rewatching? Try Timeline order.</p>
+<div id="list"></div>
+<div class="c" id="end"><h2>Avengers: Secret Wars</h2><div class="m">In theaters December 17, 2027</div></div>
+<details><summary>Keep it on your phone</summary><p>iPhone/iPad: open this page in Safari, tap Share, then Add to Home Screen. Android: open in Chrome, tap ⋮, then Add to Home screen.</p></details>
+<details><summary>FAQ and fixes</summary><p><b>Short on time?</b> Turn on Fast track for the essentials.</p><p><b>Why is Black Widow early?</b> Its story follows Civil War. Save its post-credits scene until after Far From Home.</p><p><b>What’s left off?</b> Venom, Morbius, Madame Web and Blade.</p><p><b>New 2027 releases?</b> This list ends at Doomsday. Check Marvel’s slate for anything added before the premiere.</p></details>
+<p class="m">Unofficial fan project, not affiliated with Marvel Studios, Disney or Sony. Titles and character names belong to their owners. Runtimes are approximate. Timeline order is approximate too.</p>
+</main><script>
+// title|year|hours|flags(s=show,o=optional,f=fast)|story time|note
+const D=`#The Infinity Saga
+Iron Man|2008|2.1||2010|Where it all starts. Stay for the credits.
+The Incredible Hulk|2008|1.9||2011|Sets up threads that return in Brave New World.
+Iron Man 2|2010|2.1||2011.1|Black Widow arrives.
+Thor|2011|1.9||2011.2|Meet Thor and Loki.
+Captain America: The First Avenger|2011|2.1||1943|Steve Rogers’ origin.
+The Avengers|2012|2.4|f|2012|The first team-up.
+Iron Man 3|2013|2.2||2012.5|Tony after New York.
+Agents of S.H.I.E.L.D. S1|2013|16|so|2013|Eps 1–7, Dark World, 8–16, Winter Soldier, then 17–22.
+Thor: The Dark World|2013|1.9||2013.2|Loki’s arc continues.
+Captain America: The Winter Soldier|2014|2.3||2014|Reshapes the whole universe.
+Guardians of the Galaxy|2014|2||2014.2|The cosmic side opens.
+Guardians of the Galaxy Vol. 2|2017|2.3||2014.4|Family business.
+Avengers: Age of Ultron|2015|2.4|f|2015|Introduces Vision and Wanda.
+Ant-Man|2015|2||2015.2|Introduces the Quantum Realm.
+Captain America: Civil War|2016|2.5|f|2016|The team splits.
+Black Widow|2021|2.2|f|2016.1|STOP before the post-credits scene.
+Doctor Strange|2016|1.9||2016.5|Magic enters the story.
+Spider-Man: Homecoming|2017|2.2||2016.8|Peter’s first solo outing.
+Thor: Ragnarok|2017|2.2||2017|Thor and Hulk off-world.
+Black Panther|2018|2.3||2017.2|Welcome to Wakanda.
+Avengers: Infinity War|2018|2.5|f|2018|Thanos arrives.
+Ant-Man and the Wasp|2018|2||2018.1|Watch the mid-credits scene.
+Captain Marvel|2019|2.1||1995|Carol Danvers’ origin.
+Avengers: Endgame|2019|3|f|2023|The Infinity Saga finale.
+Spider-Man: Far From Home|2019|2.1||2024|Watch both credit scenes.
+#Street Level
+Daredevil S1|2015|12|s|2015.3|Start of the Netflix track.
+Jessica Jones S1|2015|12|s|2015.4|Jessica’s introduction.
+Luke Cage S1–2|2016|24|so|2016.2|Optional side quest.
+Daredevil S2|2016|12|s|2016.3|The Punisher debuts.
+Iron Fist S1–2|2017|22|so|2017.1|Watch S1 before The Defenders.
+The Defenders|2017|7|so|2017.3|The street team-up.
+The Punisher S1|2017|12|s|2017.4|Frank Castle’s own story.
+Jessica Jones S2–3|2018|24|so|2018.2|Optional.
+Daredevil S3|2018|12|s|2018.3|A high point of the Netflix era.
+The Punisher S2|2019|12|s|2018.4|Frank returns.
+#The Multiverse Saga
+WandaVision|2021|6|s|2023.1|Needed for Multiverse of Madness.
+The Falcon and the Winter Soldier|2021|5|s|2024.1|Sam takes up the shield.
+Loki S1|2021|5|sf|2023.05|STOP after S1. S2 comes later.
+What If...? S1|2021|5|so|2023.06|Episode 4 matters for Doctor Strange 2.
+Shang-Chi|2021|2.2||2024.2|A new hero.
+Eternals|2021|2.6|o|2024.3|Skippable, but it changes the map.
+Hawkeye eps 1–5|2021|4|s|2024.7|STOP after episode 5.
+The Amazing Spider-Man films (2)|2012–14|4.6|o|2011.6|Side quest before No Way Home.
+Raimi Spider-Man trilogy|2002–07|6.3|o|2002.5|Side quest before No Way Home.
+Spider-Man: No Way Home|2021|2.5||2024.75|Worlds collide.
+Hawkeye ep 6|2021|1|s|2024.8|Now finish the finale.
+Moon Knight|2022|5|so|2025|Standalone.
+Doctor Strange in the Multiverse of Madness|2022|2.1||2024.9|Multiverse rules.
+Ms. Marvel|2022|5|s|2025.1|Sets up The Marvels.
+Thor: Love and Thunder|2022|2||2025.2|Thor’s next chapter.
+She-Hulk|2022|5|so|2025.3|Light and optional.
+Black Panther: Wakanda Forever|2022|2.7|f|2025.4|Namor and Talokan.
+Ant-Man and the Wasp: Quantumania|2023|2.1|f|2025.5|Kang steps forward.
+Loki S2|2023|5|sf|2023.07|Essential multiverse chapter.
+Guardians of the Galaxy Vol. 3|2023|2.5||2026|A farewell.
+Secret Invasion|2023|4.5|so|2026.1|Fury before The Marvels.
+The Marvels|2023|1.8||2026.2|Stay mid-credits.
+Echo|2024|4|so|2025.6|Bridges Hawkeye and Born Again.
+#The X-Men Homework
+X-Men|2000|1.8||2000|The Fox universe begins.
+X2: X-Men United|2003|2.2||2003|Nightcrawler joins.
+X-Men: The Last Stand|2006|1.8||2006|Beast joins.
+X-Men: First Class|2011|2.2|o|1962|Helps with Days of Future Past.
+X-Men: Days of Future Past|2014|2.2||1973|Two casts, one story.
+Deadpool|2016|1.8||2016.4|R-rated.
+Logan|2017|2.3||2029|R-rated. Before Deadpool 2.
+Deadpool 2|2018|2||2018.5|R-rated.
+Deadpool & Wolverine|2024|2.1|f|2024.95|Bridges Fox and the MCU.
+#The Final Run
+Agatha All Along|2024|6|s|2026.3|Follows WandaVision.
+Captain America: Brave New World|2025|2|f|2027|Sam’s Avengers-era chapter.
+Daredevil: Born Again S1|2025|8|s|2026.6|Needs the street-level track.
+Thunderbolts*|2025|2.1|f|2027.2|Do not skip the post-credits scene.
+Ironheart|2025|4.5|so|2025.7|Optional.
+The Fantastic Four: First Steps|2025|1.9|f|1964|Do not skip.
+Wonder Man|2026|4.5|so|2027.3|Self-contained.
+Daredevil: Born Again S2|2026|7|s|2027.1|Finish before Brand New Day.
+The Punisher: One Last Kill|2026|1||2027.4|Special.
+Spider-Man: Brand New Day|2026|2.4|f|2027.5|Peter’s new chapter.
+VisionQuest|2026|6|s|2027.6|Vision versus Ultron.
+Avengers: Doomsday|2026|2.5|f|2028|The last stop before Secret Wars.`;
+let part='';const I=[];D.split('\n').forEach(l=>{if(l[0]=='#'){part=l.slice(1);return}const[t,y,h,g,w,n]=l.split('|');I.push({t,y,h:+h,g,w:+w,n,part})});
+// Watch for|How it ties — same order as D
+const X=`Tony building the first suit|Launches the universe and the Avengers idea
+The hunt for a cure|Introduces General Ross
+Tony’s father’s legacy|Brings Natasha in
+Loki’s resentment|Starts Loki’s long arc
+The serum and Bucky|Steve and the Tesseract
+The team learning to work together|The model for every later team-up
+Tony’s anxiety|Shapes his later choices
+Coulson’s new team|Side view of S.H.I.E.L.D.
+The Aether|An Infinity Stone enters play
+Who can be trusted|Sets up Bucky and Sam
+The orb|Explains the Stones and Thanos
+Peter and his father|Deepens the cosmic team
+Visions of what is coming|Births Vision, shapes Wanda
+The shrinking tech|Quantum Realm matters later
+The Accords|Splits the heroes before Thanos
+Natasha’s family|Introduces Yelena for Thunderbolts*
+The rules of sorcery|Foundation for multiverse stories
+Peter and Tony|Starts this Peter’s arc
+Hela and Asgard|Leads straight into Infinity War
+T’Challa and the throne|Wakanda joins the wider world
+The hunt for the Stones|The stakes of an Avengers-scale loss
+The Quantum Realm|The key to Endgame
+Fury’s early days|Sets up The Marvels
+The callbacks|Closes one era and opens the next
+Life after Endgame|Hints at the multiverse idea
+Matt’s two lives|Sets up Born Again
+Kilgrave|Street-level background
+Harlem’s politics|Side story for the Defenders
+Frank and Elektra|Introduces the Punisher
+Danny’s training|Feeds The Defenders
+The first team meeting|Pays off the solo shows
+Frank’s past|Character background
+Jessica’s family|Closes her story
+Fisk’s schemes|Key background for Born Again
+Who Frank protects|Leads into his later appearances
+Wanda’s grief|Leads to Multiverse of Madness
+What the shield means|Sets up Brave New World
+The TVA and variants|Core multiverse rules
+Alternate choices|Shows how timelines differ
+The Ten Rings signal|A new hero on the board
+The Celestial|Its aftermath returns later
+Kate and Clint|Introduces a new archer
+The web-swinging rivals|Context for No Way Home
+Peter’s losses|Context for No Way Home
+Familiar faces|Universes collide, a key Secret Wars idea
+The family fallout|Finishes Kate’s introduction
+Marc and Steven|Mostly standalone
+Incursions|Names a threat central to this saga
+Kamala’s bangle|Leads into The Marvels
+Gorr and Jane|Continues Thor’s story
+She breaks the fourth wall|Light side connections
+Talokan|Shuri’s new role
+Kang|Multiverse stakes grow
+The loom|Essential multiverse groundwork
+Rocket’s past|Ends this team’s run
+Who is a Skrull|Fury’s state of mind
+The power swapping|Watch the mid-credits link to X-Men
+Maya’s roots|Bridges to Born Again
+Mutants versus humans|Meet Xavier and Magneto
+Nightcrawler and Stryker|Deepens the Fox X-Men
+The Phoenix|Closes the first trilogy
+Xavier and Magneto young|Origins for both
+The two time periods|Reshapes the Fox timeline
+The meta jokes|Sets up Wade
+Logan and Laura|A farewell that gets revisited
+Cable|Sets up the next Deadpool
+The Void|Links Fox heroes to the MCU
+Agatha’s coven|Follows Wanda’s fallout
+Ross and Sam|Rebuilding the Avengers
+Fisk in power|Street-level status
+The team forming|Watch the post-credits scene
+Riri’s choices|Side story
+The retro world|Brings the Four and Doom into focus
+Simon’s acting career|Mostly standalone
+Matt versus Fisk|Continues the street thread
+Frank’s state of mind|Character special
+Peter’s new life|Where Spider-Man stands now
+Vision’s identity|Continues from WandaVision
+Doom’s plan|The direct lead-in to Secret Wars`.split('\n');
+I.forEach((x,k)=>[x.wf,x.tie]=X[k].split('|'));
+const $=i=>document.getElementById(i),KEY='rtsw';let S={done:{},opt:true,hide:false,movies:false,fast:false,time:false,shut:{}};
+try{Object.assign(S,JSON.parse(localStorage.getItem(KEY))||{})}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
+const box=(a)=>a.map(([v,l])=>`<div><span class="n">${v}</span><span class="m">${l}</span></div>`).join('');
+const left=()=>Math.max(0,new Date(2027,11,17)-Date.now());
+function tick(){const s=left()/1000|0;$('cd').innerHTML=box([[s/86400|0,'days'],[s/3600%24|0,'hours'],[s/60%60|0,'mins'],[s%60,'secs']])}
+const F=[['opt','Showing optional'],['hide','Hide watched'],['movies','Movies only'],['fast','Fast track'],['time','Timeline order']];
+let armed=false,up;
+function draw(){
+ const pool=I.filter(x=>(S.opt||!x.g.includes('o'))&&(!S.movies||!x.g.includes('s'))&&(!S.fast||x.g.includes('f')));
+ if(S.time)pool.sort((a,b)=>a.w-b.w);
+ const todo=pool.filter(x=>!S.done[x.t]),n=pool.length-todo.length,p=pool.length?Math.round(n/pool.length*100):0;
+ const hrs=todo.reduce((a,x)=>a+x.h,0),wk=Math.ceil(left()/6048e5);
+ up=todo[0];$('pct').textContent=p+'% complete';$('fill').style.width=p+'%';
+ $('next').textContent=up?'▸ Up next: '+up.t:'All caught up!';
+ $('stats').innerHTML=box([[n+'/'+pool.length,'watched'],[Math.ceil(hrs),'hrs left'],[wk,'weeks left'],[wk?(todo.length/wk).toFixed(1):0,'movies/series per week']]);
+ $('f').innerHTML=F.map(([k,l])=>`<button data-k="${k}" aria-pressed="${S[k]}">${l}</button>`).join('')+`<button data-k="share">Share</button><button data-k="reset">${armed?'Tap again to reset':'Reset'}</button>`;
+ let last='',h='';pool.forEach((x,i)=>{const d=S.done[x.t];if(S.hide&&d)return;
+  if(!S.time&&x.part!=last){last=x.part;const a=pool.filter(y=>y.part==last),c=a.filter(y=>S.done[y.t]).length;h+=`<button class="sec" data-p="${last}" aria-expanded="${!S.shut[last]}"><span class="n">${last}</span><span class="m">${c} of ${a.length} watched</span><div class="bar"><i style="width:${c/a.length*100}%"></i></div></button>`}
+  h+=`<label id="i${i}" ${!S.time&&S.shut[x.part]?'hidden':''} class="${d?'done':''}"><input type="checkbox" data-t="${x.t}" ${d?'checked':''}><span><b>${x.t}</b><span class="tag">${x.g.includes('s')?'Show':'Film'}</span>${x.g.includes('o')?'<span class="tag">Optional</span>':''}<br><span class="m">${x.y} · ~${x.h} h</span><br><span class="${x.n.includes('STOP')?'stop':'m'}">${x.n}</span><details><summary>Watch for &amp; how it ties</summary><p class="m" onclick="event.preventDefault()"><b>Watch for:</b> ${x.wf}<br><b>How it ties:</b> ${x.tie}</p></details></span></label>`});
+ $('list').innerHTML=h;
+ $('end').querySelector('.m').textContent=todo.length?'In theaters December 17, 2027':'Road complete. You’re ready for December 17, 2027!';
+ window.pool=pool}
+$('list').onchange=e=>{S.done[e.target.dataset.t]=e.target.checked;save();draw()};
+$('list').onclick=e=>{const b=e.target.closest('.sec');if(!b)return;const p=b.dataset.p;S.shut[p]=!S.shut[p];save();draw()};
+$('next').onclick=()=>{if(!up)return;S.shut[up.part]=false;save();draw();$('i'+window.pool.indexOf(up)).scrollIntoView({behavior:'smooth',block:'center'})};
+$('f').onclick=e=>{const k=e.target.dataset.k;if(!k)return;$('msg').textContent='';
+ if(k=='share'){const t=`Road to Secret Wars: I’m ${$('pct').textContent}.`;const fail=()=>$('msg').textContent='Copy this: '+t;
+  try{navigator.clipboard.writeText(t).then(()=>$('msg').textContent='Progress copied.',fail)}catch(x){fail()}return}
+ if(k=='reset'){if(armed)S.done={};armed=!armed}else{S[k]=!S[k];armed=false}save();draw()};
+tick();setInterval(tick,1000);draw();
+</script></body></html>
