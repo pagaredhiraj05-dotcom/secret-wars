@@ -237,5 +237,6 @@ addEventListener('beforeinstallprompt',e=>{e.preventDefault();ask=e});
 addEventListener('appinstalled',()=>{$('install').hidden=true;$('how').textContent='Installed! Open it from your home screen.'});
 if(matchMedia('(display-mode: standalone)').matches)$('install').hidden=true;
 $('install').onclick=()=>{if(ask){ask.prompt();ask=null}else $('how').textContent='In Chrome, tap ⋮, then “Add to Home screen” or “Install app”. It may already be installed.'};
+if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
 tick();setInterval(tick,1000);draw();
 </script></body></html>
