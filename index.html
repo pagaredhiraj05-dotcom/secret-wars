@@ -2,6 +2,7 @@
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Road to Secret Wars — MCU Watch Tracker</title>
+<link rel="manifest" href="manifest.json"><meta name="theme-color" content="#8c0b14"><link rel="icon" href="icon-192.png">
 <meta name="claude:search" content="A fan-made watch-order checklist for Avengers: Secret Wars with a countdown, progress and pace stats, filters and stop points. Dark red theme.">
 <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;600&display=swap" rel="stylesheet">
 <style>
@@ -21,7 +22,7 @@ label input{accent-color:var(--red);width:20px;height:20px;flex:none}label detai
 details{border-top:1px solid var(--line);padding:10px 0}
 label[hidden]{display:none}.sec{display:block;width:100%;text-align:left;margin:24px 0 8px;padding:12px 16px;border-radius:12px;border:1px solid var(--red);background:linear-gradient(100deg,#8c0b14,var(--card))}.sec .n{font-size:1.7rem}.sec .n:after{content:'▾';float:right}.sec[aria-expanded=false] .n:after{content:'▸'}.sec .bar{height:5px;margin-top:6px}.sec .bar i{background:#fff}
 </style></head><body><main>
-<header><div class="m">Fan-made tracker · The complete MCU watch order</div><h1>ROAD TO<br>SECRET WARS</h1>
+<header><button class="go" id="install">📲 Install app</button><div class="m" id="how" role="status"></div><div class="m">Fan-made tracker · The complete MCU watch order</div><h1>ROAD TO<br>SECRET WARS</h1>
 <p>Every movie and show to watch before December 17, 2027, in order, with stop points. Tap anything to check it off. Progress saves on this device.</p></header>
 <div class="g" id="cd"></div><div class="c m">Avengers: Secret Wars premieres <b>Dec 17, 2027</b></div>
 <p class="c"><span class="n" id="pct"></span></p><div class="bar"><i id="fill"></i></div>
@@ -231,5 +232,10 @@ $('f').onclick=e=>{const k=e.target.dataset.k;if(!k)return;$('msg').textContent=
  if(k=='share'){const t=`Road to Secret Wars: I’m ${$('pct').textContent}.`;const fail=()=>$('msg').textContent='Copy this: '+t;
   try{navigator.clipboard.writeText(t).then(()=>$('msg').textContent='Progress copied.',fail)}catch(x){fail()}return}
  if(k=='reset'){if(armed)S.done={};armed=!armed}else{S[k]=!S[k];armed=false}save();draw()};
+let ask;
+addEventListener('beforeinstallprompt',e=>{e.preventDefault();ask=e});
+addEventListener('appinstalled',()=>{$('install').hidden=true;$('how').textContent='Installed! Open it from your home screen.'});
+if(matchMedia('(display-mode: standalone)').matches)$('install').hidden=true;
+$('install').onclick=()=>{if(ask){ask.prompt();ask=null}else $('how').textContent='In Chrome, tap ⋮, then “Add to Home screen” or “Install app”. It may already be installed.'};
 tick();setInterval(tick,1000);draw();
 </script></body></html>
